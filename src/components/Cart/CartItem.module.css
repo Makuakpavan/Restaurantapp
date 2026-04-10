@@ -1,0 +1,103 @@
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: linear-gradient(180deg,#ffffff 0%,#fffbf8 100%);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  border: 1px solid rgba(138,43,6,0.06);
+  margin: 0.5rem 0;
+  list-style: none;
+  justify-content: space-between;
+
+}
+
+/* wrap inside the list item (your markup places content inside a div) */
+.cart-item > div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* product name */
+.cart-item h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+/* price + amount row */
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+/* price badge */
+.price {
+  font-weight: 800;
+  color: #8a2b06;
+  background: rgba(138,43,6,0.06);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  min-width: 4.5rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* amount badge */
+.amount {
+  font-weight: 700;
+  color: #333;
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+/* action buttons row */
+.actions {
+  margin-top: 0.6rem;
+  align-items: flex-end;
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* style for the +/- buttons */
+.actions button {
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+  color: #8a2b06;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 120ms ease, transform 80ms ease;
+}
+
+/* hover/focus */
+.actions button:hover,
+.actions button:focus {
+  background: rgba(138,43,6,0.06);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* compact mobile layout */
+@media (max-width: 480px) {
+  .cart-item {
+    padding: 0.6rem 0.75rem;
+  }
+
+  .price {
+    min-width: 3.6rem;
+    padding: 0.2rem 0.45rem;
+  }
+
+  .actions {
+    justify-content: flex-end;
+  }
+}

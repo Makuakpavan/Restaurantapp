@@ -1,0 +1,45 @@
+.input {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    gap: 0.5rem;
+}
+
+.input label {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.input input {
+    width: 3rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font: inherit;
+    padding: 0.25rem 0.5rem;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .input {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .input label {
+        font-size: 0.9rem;
+    }
+    
+    .input input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .input {
+        margin-bottom: 0.75rem;
+    }
+    
+    .input label {
+        font-size: 0.85rem;
+    }
+}

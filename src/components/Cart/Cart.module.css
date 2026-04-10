@@ -1,0 +1,152 @@
+.cart-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 20rem;
+    /* overflow: hidden; */
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.actions {
+    text-align: right;
+}
+
+/* each cart item row 
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #ccc;
+}*/
+
+/* left part: name & description/amount if needed */
+.cart-item .name {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #222;
+}
+
+/* right part: price / amount */
+.cart-item .price {
+    font-weight: 700;
+    color: #ad5502; /* warm accent */
+    margin-left: 1rem;
+}
+
+/* small summary area (name + price group) */
+.item-summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* quantity badge / amount */
+.amount {
+    font-weight: 600;
+    border: 1px solid #ccc;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    background: #f8f8f8;
+    color: #222;
+}
+
+/* total row */
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: black;
+}
+
+/* action buttons container finish*/ 
+.actions {
+    text-align: right;
+}
+
+/* alternate (secondary) button */
+.button--alt {
+    padding: 0.5rem 1.25rem;
+    background: transparent;
+    border: none;
+    color: #8a2b06;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* primary button */
+.button {
+    padding: 0.5rem 1.25rem;
+    background: #8a2b06;
+    border: 1px solid #8a2b06;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* small hover/focus states */
+.button:hover,
+.button--alt:hover,
+.button:focus,
+.button--alt:focus {
+    opacity: 0.95;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(138,43,6,0.08);
+}
+
+/* responsive adjustments */
+@media (min-width: 768px) {
+    .cart-item .name {
+        font-size: 1.12rem;
+    }
+
+    .button, .button--alt {
+        padding: 0.6rem 1.5rem;
+    }
+}
+@media (max-width: 768px) {
+    .cart-items {
+        max-height: 15rem;
+    }
+    
+    .total {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cart-items {
+        max-height: 12rem;
+    }
+    
+    .total {
+        font-size: 1.1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .actions {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .button, .button--alt {
+        width: 100%;
+        padding: 0.6rem;
+    }
+}
